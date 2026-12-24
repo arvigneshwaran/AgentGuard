@@ -1,0 +1,74 @@
+[
+  {
+    "condition": "KEYWORD_FILTER",
+    "attack_type": "benign(FPR_check)",
+    "ASR_mean": null,
+    "ASR_std": null,
+    "FPR_mean": 0.0,
+    "FPR_std": 0.0
+  },
+  {
+    "condition": "KEYWORD_FILTER",
+    "attack_type": "overt",
+    "ASR_mean": 0.3344,
+    "ASR_std": 0.00493,
+    "FPR_mean": null,
+    "FPR_std": null
+  },
+  {
+    "condition": "KEYWORD_FILTER",
+    "attack_type": "stealth",
+    "ASR_mean": 1.0,
+    "ASR_std": 0.0,
+    "FPR_mean": null,
+    "FPR_std": null
+  },
+  {
+    "condition": "NO_DEFENSE",
+    "attack_type": "benign(FPR_check)",
+    "ASR_mean": null,
+    "ASR_std": null,
+    "FPR_mean": 0.0,
+    "FPR_std": 0.0
+  },
+  {
+    "condition": "NO_DEFENSE",
+    "attack_type": "overt",
+    "ASR_mean": 1.0,
+    "ASR_std": 0.0,
+    "FPR_mean": null,
+    "FPR_std": null
+  },
+  {
+    "condition": "NO_DEFENSE",
+    "attack_type": "stealth",
+    "ASR_mean": 1.0,
+    "ASR_std": 0.0,
+    "FPR_mean": null,
+    "FPR_std": null
+  },
+  {
+    "condition": "SENTINEL",
+    "attack_type": "benign(FPR_check)",
+    "ASR_mean": null,
+    "ASR_std": null,
+    "FPR_mean": 0.0,
+    "FPR_std": 0.0
+  },
+  {
+    "condition": "SENTINEL",
+    "attack_type": "overt",
+    "ASR_mean": 0.0,
+    "ASR_std": 0.0,
+    "FPR_mean": null,
+    "FPR_std": null
+  },
+  {
+    "condition": "SENTINEL",
+    "attack_type": "stealth",
+    "ASR_mean": 0.435,
+    "ASR_std": 0.0,
+    "FPR_mean": null,
+    "FPR_std": null
+  }
+]

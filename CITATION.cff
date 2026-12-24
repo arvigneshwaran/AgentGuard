@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use SentinelMAS in your research, please cite it as below."
+title: "SentinelMAS: A Multi-Signal Runtime Defense Against Cascading Prompt Injection in Multi-Agent LLM Pipelines"
+authors:
+  - family-names: "Vigneshwaran"
+    given-names: "AR"
+  - family-names: "Bastin"
+    given-names: "S Joshua Tony"
+  - family-names: "Hariram"
+    given-names: "R"
+keywords:
+  - agentic AI
+  - prompt injection
+  - multi-agent systems
+  - LLM security
+  - runtime defense
+  - adversarial robustness
+license: MIT

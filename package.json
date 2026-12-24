@@ -1,0 +1,14 @@
+{
+  "name": "agentguard-desktop",
+  "version": "4.0.0",
+  "description": "AgentGuard: A Multi-Layer Zero-Trust Runtime Security Framework for Agentic AI Systems",
+  "main": "src/main/main.js",
+  "author": "AR Vigneshwaran, S Joshua Tony Bastin, R Hariram",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}

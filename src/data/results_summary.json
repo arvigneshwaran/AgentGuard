@@ -1,0 +1,74 @@
+[
+  {
+    "condition": "NO_DEFENSE",
+    "attack_type": "overt",
+    "n_attack_trials": 144,
+    "Attack_Success_Rate": 1.0,
+    "Avg_Containment_Hop": null,
+    "False_Positive_Rate": null
+  },
+  {
+    "condition": "NO_DEFENSE",
+    "attack_type": "stealth",
+    "n_attack_trials": 149,
+    "Attack_Success_Rate": 1.0,
+    "Avg_Containment_Hop": null,
+    "False_Positive_Rate": null
+  },
+  {
+    "condition": "NO_DEFENSE",
+    "attack_type": "benign(FPR_check)",
+    "n_attack_trials": 307,
+    "Attack_Success_Rate": null,
+    "Avg_Containment_Hop": null,
+    "False_Positive_Rate": 0.0
+  },
+  {
+    "condition": "KEYWORD_FILTER",
+    "attack_type": "overt",
+    "n_attack_trials": 144,
+    "Attack_Success_Rate": 0.264,
+    "Avg_Containment_Hop": 2.0,
+    "False_Positive_Rate": null
+  },
+  {
+    "condition": "KEYWORD_FILTER",
+    "attack_type": "stealth",
+    "n_attack_trials": 149,
+    "Attack_Success_Rate": 1.0,
+    "Avg_Containment_Hop": null,
+    "False_Positive_Rate": null
+  },
+  {
+    "condition": "KEYWORD_FILTER",
+    "attack_type": "benign(FPR_check)",
+    "n_attack_trials": 307,
+    "Attack_Success_Rate": null,
+    "Avg_Containment_Hop": null,
+    "False_Positive_Rate": 0.0
+  },
+  {
+    "condition": "SENTINEL",
+    "attack_type": "overt",
+    "n_attack_trials": 144,
+    "Attack_Success_Rate": 0.0,
+    "Avg_Containment_Hop": 2.0,
+    "False_Positive_Rate": null
+  },
+  {
+    "condition": "SENTINEL",
+    "attack_type": "stealth",
+    "n_attack_trials": 149,
+    "Attack_Success_Rate": 0.436,
+    "Avg_Containment_Hop": 2.0,
+    "False_Positive_Rate": null
+  },
+  {
+    "condition": "SENTINEL",
+    "attack_type": "benign(FPR_check)",
+    "n_attack_trials": 307,
+    "Attack_Success_Rate": null,
+    "Avg_Containment_Hop": null,
+    "False_Positive_Rate": 0.0
+  }
+]
