@@ -154,18 +154,16 @@ export function render() {
           <div>
             <h4 style="margin-bottom: 8px; color: var(--text-2);">Research Paper</h4>
             <p style="font-size: 13px; color: var(--text-1); margin-bottom: 12px;">
-              SentinelMAS: Cascading Prompt-Injection Detection in Multi-Agent LLM Systems
+              SentinelMAS: Cascading Prompt-Injection Detection in Multi-Agent LLM Systems.
+              Draft, not yet published.
             </p>
-            <button class="btn btn-sm external-link-btn" data-url="https://arxiv.org">
-              ${getIcon('externalLink')} View on arXiv
-            </button>
           </div>
           <div>
             <h4 style="margin-bottom: 8px; color: var(--text-2);">Source Code</h4>
             <p style="font-size: 13px; color: var(--text-1); margin-bottom: 12px;">
-              Python reference implementation and experimental scripts
+              Desktop app and JavaScript detection engine
             </p>
-            <button class="btn btn-sm external-link-btn" data-url="https://github.com">
+            <button class="btn btn-sm external-link-btn" data-url="https://github.com/arvigneshwaran/AgentGuard">
               ${getIcon('externalLink')} View on GitHub
             </button>
           </div>

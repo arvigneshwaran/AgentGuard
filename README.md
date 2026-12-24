@@ -106,7 +106,7 @@ The Python research engine used for the batch experiments is not part of this re
 
 ## Real LLM Mode
 
-SentinelMAS Desktop also includes a **Real LLM Mode** that calls a live LLM API instead of the deterministic offline mock simulation used for the paper's results. Its cost and non-determinism make it less suited to large-scale statistical evaluation; validating that the same containment patterns hold at scale under Real LLM Mode is ongoing work. API keys used in this mode are stored client-side and are never transmitted beyond the chosen provider — reasonable for a single-user research tool, but not a pattern to carry into multi-user deployment without a dedicated credential-management layer.
+SentinelMAS Desktop also includes a **Real LLM Mode** that calls a live LLM API instead of the deterministic offline mock simulation used for the saved results. Its cost and non-determinism make it less suited to large-scale statistical evaluation; validating that the same containment patterns hold at scale under Real LLM Mode is ongoing work. API keys used in this mode are stored client-side and are never transmitted beyond the chosen provider — reasonable for a single-user research tool, but not a pattern to carry into multi-user deployment without a dedicated credential-management layer.
 
 ## Limitations
 

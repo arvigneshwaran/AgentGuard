@@ -13,7 +13,7 @@ export function render() {
   container.innerHTML = `
     <div class="view-header">
       <h1 class="view-title">Reference Results</h1>
-      <p class="view-subtitle">Published benchmarks from the SentinelMAS v3 paper</p>
+      <p class="view-subtitle">Saved results from our own simulation runs</p>
       <button class="btn btn-primary" id="export-report-btn" style="margin-top: 12px;">
         ${getIcon('download')} Export Full Report (HTML)
       </button>

@@ -88,7 +88,7 @@ export function render() {
         </ul>
         <p>
           Use the <strong>Simulator</strong> to run live experiments, <strong>Adaptive</strong> to test 
-          against white-box attackers, and <strong>Results</strong> to compare against published benchmarks.
+          against white-box attackers, and <strong>Results</strong> to compare against saved simulation runs.
         </p>
       </div>
     </div>
